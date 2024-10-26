@@ -16,6 +16,8 @@ After which, a random trait is picked out of the remaining.
 
 ## Trait un/locking
 
+Main page: [Terminology/Event locked](https://github.com/9thCore/SCPlus/wiki/Terminology#event-locked)
+
 Two lists of traits can be picked.
 The first features traits that will be event locked when the event fires.  
 The second features traits that will be event unlocked when the event fires.
