@@ -16,4 +16,3 @@ Works in conjunction with [Expanded Event Functionality](https://github.com/9thC
 # Technical info
 
 Really, it just expands to an event per country when saving (and contracts back down when loading).  
-This is the reason why it's not recommended to use in scenarios intended for playing on mobile builds, for they cannot run more than one event a turn (or so I'm told).
