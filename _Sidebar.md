@@ -9,4 +9,4 @@
 - [Expand Event Functionality](https://github.com/9thCore/SCPlus/wiki/Expand-Event-Functionality)
 - [Per-Country Events](https://github.com/9thCore/SCPlus/wiki/Per%E2%80%90Country-Events)
 - [Expand Trait Functionality, Replace Trait Requirement](https://github.com/9thCore/SCPlus/wiki/Expand-Trait-Functionality,-Replace-Trait-Requirement)
-- [Lift Variable Type Check, Expose More Variables](https://github.com/9thCore/SCPlus/wiki/Lift-Variable-Type-Check,-Expose-More-Variables)
+- [Lift Variable Type Check, Expose More Variables, Widen Variable Accessibility](https://github.com/9thCore/SCPlus/wiki/Lift-Variable-Type-Check,-Expose-More-Variables,-Widen-Variable-Accessibility)
